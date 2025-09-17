@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Style the scrollbar track */
+::-webkit-scrollbar {
+    width: 10px;  
+    height: 12px; 
+}
+
+/* Style the scrollbar handle (the draggable part) */
+::-webkit-scrollbar-thumb {
+    background-color: rgb(246, 9, 214); 
+    border-radius: 10px; 
+}
